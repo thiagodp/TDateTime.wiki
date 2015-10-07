@@ -1,6 +1,6 @@
 #TDateTime
 
-There are three available classes: `TDateTime`, `TDate`, and `TTime`. The first one inherits from PHP's `\DateTime` and is the parent class of `TDate` and `TTime`. Thus, `TDateTime` is compatible with `DateTime` and can replace it. Its child classes just change the formatting methods, such as `toString()` and `toDatabaseFormat()` in order to facilitate the conversion to string or their storage into databases.
+There are three available classes: `TDateTime`, `TDate`, and `TTime`. The first one inherits from PHP's `\DateTime` and it is the parent class of `TDate` and `TTime`. Thus, `TDateTime` is compatible with `DateTime` and can replace it. Its child classes just change the formatting methods, such as `toString()` and `toDatabaseFormat()` in order to facilitate the conversion to string or their storage into databases.
 
 ## Main methods
 
@@ -74,29 +74,29 @@ The following methods are the main methods in `TDateTime`. Please check the clas
 
 ### Minute
 
-* `int minute()`;
-* `TDateTime& setMinute( int $minute )`;
-* `TDateTime& addMinutes( int $minutes )`;
-* `TDateTime& addOneMinute()`;
-* `TDateTime& plusMinutes( int $minutes )`;
-* `TDateTime& plusOneMinute()`;
-* `TDateTime& subMinutes( int $minutes )`;
-* `TDateTime& subOneMinute()`;
-* `TDateTime& minusMinutes( int $minutes )`;
-* `TDateTime& minusOneMinute()`;
+* `int minute()` gets the minute;
+* `TDateTime& setMinute( int $minute )` sets the minute. This method is chainnable;
+* `TDateTime& addMinutes( int $minutes )` adds the given minutes. This method is chainnable;
+* `TDateTime& addOneMinute()` adds one minute. This method is chainnable;
+* `TDateTime& plusMinutes( int $minutes )` same as `addMinutes()`;
+* `TDateTime& plusOneMinute()` same as `addOneMinute()`;
+* `TDateTime& subMinutes( int $minutes )` subtracts the given minutes. This method is chainnable;
+* `TDateTime& subOneMinute()` subtracts one minute. This method is chainnable;
+* `TDateTime& minusMinutes( int $minutes )` same as `subMinute()`;
+* `TDateTime& minusOneMinute()` same as `subOneMinute()`;
 
 ### Second
 
-* `int second()`;
-* `TDateTime& setSecond( int $second )`;
-* `TDateTime& addSeconds( int $seconds )`;
-* `TDateTime& addOneSecond()`;
-* `TDateTime& plusSeconds( int $seconds )`;
-* `TDateTime& plusOneSecond()`;
-* `TDateTime& subSeconds( int $seconds )`;
-* `TDateTime& subOneSecond()`;
-* `TDateTime& minusSeconds( int $seconds )`;
-* `TDateTime& minusOneSecond()`;
+* `int second()` gets the second;
+* `TDateTime& setSecond( int $second )` sets the second. This method is chainnable;
+* `TDateTime& addSeconds( int $seconds )` adds the given seconds. This method is chainnable;
+* `TDateTime& addOneSecond()` adds one second. This method is chainnable;
+* `TDateTime& plusSeconds( int $seconds )` same as `addSeconds`;
+* `TDateTime& plusOneSecond()` same as `addOneSecond`;
+* `TDateTime& subSeconds( int $seconds )` subtracts the given seconds. This method is chainnable;
+* `TDateTime& subOneSecond()` subtracts one second. This method is chainnable;
+* `TDateTime& minusSeconds( int $seconds )` same as `subSeconds`;
+* `TDateTime& minusOneSecond()` same as `subOneSecond`;
 
 ### Micro
 
@@ -104,24 +104,24 @@ The following methods are the main methods in `TDateTime`. Please check the clas
 
 ### Diff
 
-* `int|double diffInYears( \DateTime $dateTime, $absolute = true )`;
-* `int|double diffInMonths( \DateTime $dateTime, $absolute = true )`;
-* `int|double diffInDays( \DateTime $dateTime, $absolute = true )`;
-* `int|double diffInWeeks( \DateTime $dateTime, $absolute = true )`;
-* `int|double diffInHours( \DateTime $dateTime, $absolute = true )`;
-* `int|double diffInMinutes( \DateTime $dateTime, $absolute = true )`;
-* `int|double diffInSeconds( \DateTime $dateTime, $absolute = true )`;
+* `int|double diffInYears( \DateTime $dateTime, $absolute = true )` returns the difference in years from a given `\DateTime`. If absolute is true, it returns an integer value. Otherwise a double value;
+* `int|double diffInMonths( \DateTime $dateTime, $absolute = true )` returns the difference in months from a given `\DateTime`. If absolute is true, it returns an integer value. Otherwise a double value;
+* `int|double diffInDays( \DateTime $dateTime, $absolute = true )` returns the difference in days from a given `\DateTime`. If absolute is true, it returns an integer value. Otherwise a double value;
+* `int|double diffInWeeks( \DateTime $dateTime, $absolute = true )` returns the difference in weeks from a given `\DateTime`. If absolute is true, it returns an integer value. Otherwise a double value;
+* `int|double diffInHours( \DateTime $dateTime, $absolute = true )` returns the difference in hours from a given `\DateTime`. If absolute is true, it returns an integer value. Otherwise a double value;
+* `int|double diffInMinutes( \DateTime $dateTime, $absolute = true )` returns the difference in minutes from a given `\DateTime`. If absolute is true, it returns an integer value. Otherwise a double value;
+* `int|double diffInSeconds( \DateTime $dateTime, $absolute = true )` returns the difference in seconds from a given `\DateTime`. If absolute is true, it returns an integer value. Otherwise a double value;
 
 ### Value handling utilities
 
-* `TDateTime& clearDate()`;
-* `TDateTime& clearTime()`;
-* `TDateTime& clear()`;	
-* `TDateTime& copyDate( \DateTime $dateTime )`;
-* `TDateTime& copyTime( \DateTime $dateTime )`;
-* `TDateTime& copyDateTime( \DateTime $dateTime )`;
-* `TDateTime& copy( \DateTime $dateTime )`;
-* `TDateTime newCopy()` returns a new copy;
+* `TDateTime& clearDate()` clears the date part of the datetime;
+* `TDateTime& clearTime()` clears the time part of the datetime;
+* `TDateTime& clear()` clear the date and time;	
+* `TDateTime& copyDate( \DateTime $dateTime )` copy the date part of a `\DateTime`;
+* `TDateTime& copyTime( \DateTime $dateTime )` copy the time part of a `\DateTime`;
+* `TDateTime& copyDateTime( \DateTime $dateTime )` copy a `\DateTime`;
+* `TDateTime& copy( \DateTime $dateTime )` same as `copyDateTime()`;
+* `TDateTime newCopy()` creates a copy of the current instance;
 
 ### Comparison
 
