@@ -173,3 +173,21 @@ The following methods are the main methods in `TDateTime`. Please check the clas
 * `TDateTime& fromAmericanDateString( $text, \DateTimeZone $timezone = null )`;
 * `TDateTime& fromAmericanTimeString( $text, \DateTimeZone $timezone = null )`;
 * `TDateTime& fromAmericanSimpleTimeString( $text, \DateTimeZone $timezone = null )`;
+
+## Useful constants
+
+Days of week:
+* `SUNDAY` = 0;
+* `MONDAY` = 1;
+* `TUESDAY` = 2;
+* `WEDNESDAY` = 3;
+* `THURSDAY` = 4;
+* `FRIDAY` = 5;
+* `SATURDAY` = 6;
+	
+Others:
+* `MONTHS_PER_YEAR` = 12;
+* `WEEKS_PER_MONTH` = 4;
+* `DAYS_PER_WEEK` = 7;
+* `SECONDS_PER_MINUTE` = 60;
+* `MINUTES_PER_HOUR` = 60;
