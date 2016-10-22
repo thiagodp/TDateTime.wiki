@@ -141,12 +141,12 @@ The following methods are the main methods in `TDateTime`. Please check the clas
 * `string dateString()`;
 * `string timeString()`;
 * `string simpleTimeString()`;
-* `TDateTime& fromString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromDateString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromTimeString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromSimpleTimeString( $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromDateString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromTimeString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromSimpleTimeString(string $text, \DateTimeZone $timezone = null )`;
 * `TDateTime& fromDateTime( \DateTime $dateTime )`;
-* `TDateTime& parse( $format , $time, \DateTimeZone $timezone = null )`;
+* `TDateTime& parse( string $format , $time, \DateTimeZone $timezone = null )`;
 
 ### Format-specific conversions
 
@@ -154,25 +154,36 @@ The following methods are the main methods in `TDateTime`. Please check the clas
 * `string toDatabaseDateString()`;
 * `string toDatabaseTimeString()`;
 * `string toDatabaseSimpleTimeString()`;
-* `TDateTime& fromDatabaseString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromDatabaseDateString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromDatabaseTimeString( $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromDatabaseString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromDatabaseDateString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromDatabaseTimeString( string $text, \DateTimeZone $timezone = null )`;
 * `string toBrazilianString()`;
 * `string toBrazilianDateString()`;
 * `string toBrazilianTimeString()`;
 * `string toBrazilianSimpleTimeString()`;
-* `TDateTime& fromBrazilianString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromBrazilianDateString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromBrazilianTimeString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromBrazilianSimpleTimeString( $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromBrazilianString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromBrazilianDateString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromBrazilianTimeString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromBrazilianSimpleTimeString( string $text, \DateTimeZone $timezone = null )`;
 * `string toAmericanString()`;
 * `string toAmericanDateString()`;
 * `string toAmericanTimeString()`;
 * `string toAmericanSimpleTimeString()`;
-* `TDateTime& fromAmericanString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromAmericanDateString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromAmericanTimeString( $text, \DateTimeZone $timezone = null )`;
-* `TDateTime& fromAmericanSimpleTimeString( $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromAmericanString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromAmericanDateString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromAmericanTimeString( string $text, \DateTimeZone $timezone = null )`;
+* `TDateTime& fromAmericanSimpleTimeString( string $text, \DateTimeZone $timezone = null )`;
+
+## Validation
+
+* `bool isValidTime( string $time, string $separator = ':' )`;
+* `bool isValidSimpleTime( string $time, string $separator = ':' )`;
+* `bool isValidDatabaseDateTime( string $dateTime, string $dateSeparator = '/', string $timeSeparator = ':' )`;
+* `bool isValidDatabaseDate( string $date, string $separator = '/' )`;
+* `bool isValidAmericanDateTime( string $dateTime, string $dateSeparator = '/', string $timeSeparator = ':' )`;
+* `bool isValidAmericanDate( string $date, string $separator = '/' )`;
+* `bool isValidBrazilianDateTime( string $dateTime, string $dateSeparator = '/', string $timeSeparator = ':' )`;
+* `bool isValidBrazilianDate( string $date, string $separator = '/' )`;
 
 ## Useful constants
 
